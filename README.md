@@ -31,4 +31,4 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 
 ### 🌱 Side Project
 
-- [SoloShift](https://github.com/rapagoo/SoloShift) — 혼자 공부·구직하는 하루를 출근·목표·집중 세션·퇴근 흐름으로 관리하는 웹앱 ([배포](https://solo-shift.vercel.app)) · Next.js, TypeScript
+- [SoloShift](https://github.com/rapagoo/SoloShift) — 혼자 공부·구직하는 하루를 출근·목표·집중 세션·퇴근 흐름으로 관리하는 웹앱 · Next.js, TypeScript
