@@ -13,7 +13,7 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 | Embedded | C · STM32 HAL · FreeRTOS · UART / I2C / ADC / PWM / RTC |
 | Embedded Linux | Raspberry Pi · Jetson Nano · TCP 소켓 · Bluetooth (RFCOMM) · systemd |
 | Edge AI | Python · YOLOv8 · ONNX · TensorRT · OpenCV |
-| Etc | Git · PySide6 · TypeScript / Next.js |
+| Etc | Git · PySide6 |
 
 ### 🚀 Projects
 
@@ -29,7 +29,3 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 - [Practice-Firmware](https://github.com/rapagoo/Practice-Firmware) — STM32 UART·ADC·I2C 센서·RTC·Timer/PWM, FreeRTOS 동기화
 - [Practice-Linux](https://github.com/rapagoo/Practice-Linux) — TCP 소켓 파일 전송, `select()` 1:1 채팅
 - [코딩 테스트](https://github.com/rapagoo/algo) — 백준 C++ 풀이 · [프로그래머스](https://github.com/rapagoo/coding-test)
-
-### 🌱 Side Project
-
-- [SoloShift](https://github.com/rapagoo/SoloShift) — 혼자 공부·구직하는 하루를 출근·목표·집중 세션·퇴근 흐름으로 관리하는 웹앱 · Next.js, TypeScript
