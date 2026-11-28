@@ -21,7 +21,7 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 |---|---|---|
 | 🎎 [**Project-Mugunghwa**](https://github.com/rapagoo/Project-Mugunghwa) | Jetson·Pi·STM32·Arduino 4보드로 만든 "무궁화 꽃이 피었습니다" 게임. **Pi 경기 제어·통신 연동, Jetson 추론 담당**, TensorRT로 **12.76 → 18.53 FPS** (팀 2명) | C, Raspberry Pi, Jetson, YOLOv8-pose, TensorRT |
 | 🚲 [**Project-NOSTOS**](https://github.com/rapagoo/Project-NOSTOS) | 그룹 라이딩 중 속도·환경·안전 신호를 공유하는 3노드 임베디드 시스템. **STM32 펌웨어 담당** (팀) | C, STM32F411, FreeRTOS, ESP32-S3 BLE Mesh |
-| 🏋️ [**Workout Pose Checker**](https://github.com/rapagoo/workout_pose_checker) | 웹캠으로 스쿼트·팔굽혀펴기 자세와 횟수를 판정하는 데스크톱 앱 (팀) | Python, YOLO Pose, OpenCV, PySide6 |
+| 🏋️ [**Project-WorkoutPoseChecker**](https://github.com/rapagoo/Project-WorkoutPoseChecker) | 웹캠으로 스쿼트·팔굽혀펴기 자세와 횟수를 판정하는 데스크톱 앱 (팀) | Python, YOLO Pose, OpenCV, PySide6 |
 | (생성형 AI 프로젝트) | 진행 중, 완료 후 공개 | |
 
 ### 📚 Practice
