@@ -27,6 +27,7 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 ### 📚 Practice
 
 - [Practice-Firmware](https://github.com/rapagoo/Practice-Firmware) — STM32 UART·ADC·I2C 센서·RTC·Timer/PWM, FreeRTOS 동기화
+- [Practice-Linux](https://github.com/rapagoo/Practice-Linux) — TCP 소켓 파일 전송, `select()` 1:1 채팅
 - [코딩 테스트](https://github.com/rapagoo/algo) — 백준 C++ 풀이 · [프로그래머스](https://github.com/rapagoo/coding-test)
 
 ### 🌱 Side Project
