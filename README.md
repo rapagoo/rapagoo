@@ -26,6 +26,6 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 
 ### 📚 Practice
 
+- 🟨 [Practice-BSP](https://github.com/rapagoo/Practice-BSP) — Orange Pi Zero 3(H618)에 Bootlin Embedded Linux·커널 드라이버 과정을 옮겨 진행 중: 툴체인 → TF-A·U-Boot → 커널 → rootfs → I2C 드라이버
 - [Practice-Firmware](https://github.com/rapagoo/Practice-Firmware) — STM32 UART·ADC·I2C 센서·RTC·Timer/PWM, FreeRTOS 동기화
 - [Practice-Linux](https://github.com/rapagoo/Practice-Linux) — TCP 소켓 파일 전송, `select()` 1:1 채팅
-- [코딩 테스트](https://github.com/rapagoo/algo) — 백준 C++ 풀이 · [프로그래머스](https://github.com/rapagoo/coding-test)
