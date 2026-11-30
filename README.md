@@ -11,9 +11,9 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 | 분야 | 기술 |
 |---|---|
 | Embedded | C · STM32 HAL · FreeRTOS · UART / I2C / ADC / PWM / RTC |
-| Embedded Linux | Raspberry Pi · Jetson Nano · TCP 소켓 · Bluetooth (RFCOMM) · systemd |
+| Embedded Linux | Raspberry Pi · Jetson Nano · U-Boot · 커널 디바이스 드라이버 · Device Tree · Yocto · TCP 소켓 · Bluetooth (RFCOMM) · systemd |
 | Edge AI | Python · YOLOv8 · ONNX · TensorRT · OpenCV |
-| Etc | Git · PySide6 |
+| Etc | Git · Qt 6 · PySide6 · MySQL/SQLite · Arduino |
 
 ### 🚀 Projects
 
@@ -26,6 +26,16 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 
 ### 📚 Practice
 
-- [Practice-BSP](https://github.com/rapagoo/Practice-BSP) — Orange Pi Zero 3(H618)에 Bootlin Embedded Linux·커널 드라이버 과정을 옮겨 진행 중: 툴체인 → TF-A·U-Boot → 커널 → rootfs → I2C 드라이버
+**펌웨어·IoT**
 - [Practice-Firmware](https://github.com/rapagoo/Practice-Firmware) — STM32 UART·ADC·I2C 센서·RTC·Timer/PWM, FreeRTOS 동기화
-- [Practice-Linux](https://github.com/rapagoo/Practice-Linux) — TCP 소켓 파일 전송, `select()` 1:1 채팅
+- [Practice-IoT](https://github.com/rapagoo/Practice-IoT) — Arduino·STM32 + HC-06·ESP8266으로 IoT 서버 연동, 센서 값을 MySQL에 저장
+- [Practice-C-Cpp](https://github.com/rapagoo/Practice-C-Cpp) — 비트 연산·엔디언, app/cli/hw 계층으로 나눈 UART CLI, C++ 기초
+
+**임베디드 리눅스**
+- [Practice-RPi-BSP](https://github.com/rapagoo/Practice-RPi-BSP) — Raspberry Pi 4: U-Boot·커널 수정(시스템 콜 추가), LED·key 디바이스 드라이버 단계별 구현, Yocto 레이어
+- [Practice-BSP](https://github.com/rapagoo/Practice-BSP) — Orange Pi Zero 3(H618)로 Bootlin 과정 개인 진행 중: TF-A·U-Boot → 커널 → rootfs → I2C 드라이버
+- [Practice-Linux](https://github.com/rapagoo/Practice-Linux) — TCP 소켓·select() 채팅, gcc·make·정적/동적 라이브러리, gdb, 프로세스·IPC
+- [Practice-Qt](https://github.com/rapagoo/Practice-Qt) — Qt 6로 드라이버·소켓·차트·SQLite·웹캠을 묶은 Raspberry Pi IoT 클라이언트
+
+**AI**
+- [Practice-AI](https://github.com/rapagoo/Practice-AI) — pandas·scikit-learn → CNN → YOLO 커스텀 학습, TOPST AI-G 온디바이스 AI (예정)
