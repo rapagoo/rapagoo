@@ -29,7 +29,7 @@ STM32 펌웨어부터 Raspberry Pi·Jetson 위의 리눅스 애플리케이션�
 **펌웨어·IoT**
 - [Practice-Firmware](https://github.com/rapagoo/Practice-Firmware) — STM32 UART·ADC·I2C 센서·RTC·Timer/PWM, FreeRTOS 동기화
 - [Practice-IoT](https://github.com/rapagoo/Practice-IoT) — Arduino·STM32 + HC-06·ESP8266으로 IoT 서버 연동, 센서 값을 MySQL에 저장
-- [Practice-C-Cpp](https://github.com/rapagoo/Practice-C-Cpp) — 비트 연산·엔디언, app/cli/hw 계층으로 나눈 UART CLI, C++ 기초
+- [Practice-C-Cpp](https://github.com/rapagoo/Practice-C-Cpp) — 비트 연산·엔디언, app/cli/hw 계층으로 나눈 UART CLI, C++ 기초, 『Effective C』 2판 장별 연습문제 풀이 (진행 중)
 
 **임베디드 리눅스**
 - [Practice-RPi-BSP](https://github.com/rapagoo/Practice-RPi-BSP) — Raspberry Pi 4: U-Boot·커널 수정(시스템 콜 추가), LED·key 디바이스 드라이버 단계별 구현, Yocto 레이어
