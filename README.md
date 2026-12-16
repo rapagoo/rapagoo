@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0E7490&height=195&section=header&text=Sungrok%20Hong&fontSize=44&fontColor=E6EDF3&fontAlignY=35&desc=Embedded%20Linux%20BSP%20%C2%B7%20MCU%20Firmware&descAlignY=56&descSize=16&animation=fadeIn" width="100%" alt="Sungrok Hong Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E293B,50:334155,100:0891B2&height=195&section=header&text=Sungrok%20Hong&fontSize=44&fontColor=E6EDF3&fontAlignY=35&desc=Embedded%20Linux%20BSP%20%C2%B7%20MCU%20Firmware&descAlignY=56&descSize=16&animation=fadeIn" width="100%" alt="Sungrok Hong Header Banner" />
 
 <!-- Terminal Typing Slogan -->
 <a href="https://github.com/rapagoo">
@@ -11,7 +11,7 @@
 <!-- Contact -->
 <p>
   <a href="mailto:sungrocknroll@gmail.com">
-    <img src="https://img.shields.io/badge/sungrocknroll%40gmail.com-1E293B?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
+    <img src="https://img.shields.io/badge/sungrocknroll%40gmail.com-334155?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
   </a>
 </p>
 
@@ -34,10 +34,10 @@
 
 | 분야 | 스택 |
 | :--- | :--- |
-| **Embedded Linux & BSP** | <img src="https://img.shields.io/badge/Linux_Kernel-1E293B?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" /> <img src="https://img.shields.io/badge/Yocto-1E293B?style=flat-square&logo=linux&logoColor=38BDF8" alt="Yocto" /> <img src="https://img.shields.io/badge/Raspberry_Pi-1E293B?style=flat-square&logo=raspberrypi&logoColor=C51A4A" alt="Raspberry Pi" /> <img src="https://img.shields.io/badge/Jetson_Orin_Nano-1E293B?style=flat-square&logo=nvidia&logoColor=76B900" alt="Jetson" /> <img src="https://img.shields.io/badge/ROS_2_Jazzy-1E293B?style=flat-square&logo=ros&logoColor=E6EDF3" alt="ROS 2" /> <img src="https://img.shields.io/badge/Bluetooth_RFCOMM-1E293B?style=flat-square&logo=bluetooth&logoColor=3B82F6" alt="Bluetooth" /><br/>`TF-A` `U-Boot` `Device Driver` `Device Tree` `rootfs` `TCP Socket` `systemd` |
-| **MCU / Firmware** | <img src="https://img.shields.io/badge/C-1E293B?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" /> <img src="https://img.shields.io/badge/C%2B%2B-1E293B?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++" /> <img src="https://img.shields.io/badge/STM32_HAL-1E293B?style=flat-square&logo=stmicroelectronics&logoColor=38BDF8" alt="STM32" /> <img src="https://img.shields.io/badge/FreeRTOS-1E293B?style=flat-square&logo=arm&logoColor=3FB950" alt="FreeRTOS" /> <img src="https://img.shields.io/badge/ESP32--S3-1E293B?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32-S3" /> <img src="https://img.shields.io/badge/Arduino-1E293B?style=flat-square&logo=arduino&logoColor=00979D" alt="Arduino" /><br/>`UART` `I2C` `ADC` `PWM` `RTC` `BLE Mesh` |
-| **Tools & GUI** | <img src="https://img.shields.io/badge/Git-1E293B?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/Qt_6_%2F_PySide6-1E293B?style=flat-square&logo=qt&logoColor=41CD52" alt="Qt 6" /> <img src="https://img.shields.io/badge/MySQL-1E293B?style=flat-square&logo=mysql&logoColor=4479A1" alt="MySQL" /> <img src="https://img.shields.io/badge/SQLite-1E293B?style=flat-square&logo=sqlite&logoColor=60A5FA" alt="SQLite" /><br/>`gcc` `make` `gdb` |
-| **Edge AI** | <img src="https://img.shields.io/badge/Python-1E293B?style=flat-square&logo=python&logoColor=3776AB" alt="Python" /> <img src="https://img.shields.io/badge/YOLOv8-1E293B?style=flat-square&logo=ultralytics&logoColor=58A6FF" alt="YOLOv8" /> <img src="https://img.shields.io/badge/ONNX-1E293B?style=flat-square&logo=onnx&logoColor=38BDF8" alt="ONNX" /> <img src="https://img.shields.io/badge/TensorRT-1E293B?style=flat-square&logo=nvidia&logoColor=76B900" alt="TensorRT" /> <img src="https://img.shields.io/badge/OpenCV-1E293B?style=flat-square&logo=opencv&logoColor=5C3EE8" alt="OpenCV" /> |
+| **Embedded Linux & BSP** | <img src="https://img.shields.io/badge/Linux_Kernel-334155?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux" /> <img src="https://img.shields.io/badge/Yocto-334155?style=flat-square&logo=linux&logoColor=38BDF8" alt="Yocto" /> <img src="https://img.shields.io/badge/Raspberry_Pi-334155?style=flat-square&logo=raspberrypi&logoColor=FB7185" alt="Raspberry Pi" /> <img src="https://img.shields.io/badge/Jetson_Orin_Nano-334155?style=flat-square&logo=nvidia&logoColor=76B900" alt="Jetson" /> <img src="https://img.shields.io/badge/ROS_2_Jazzy-334155?style=flat-square&logo=ros&logoColor=E6EDF3" alt="ROS 2" /> <img src="https://img.shields.io/badge/Bluetooth_RFCOMM-334155?style=flat-square&logo=bluetooth&logoColor=3B82F6" alt="Bluetooth" /><br/>`TF-A` `U-Boot` `Device Driver` `Device Tree` `rootfs` `TCP Socket` `systemd` |
+| **MCU / Firmware** | <img src="https://img.shields.io/badge/C-334155?style=flat-square&logo=c&logoColor=A8B9CC" alt="C" /> <img src="https://img.shields.io/badge/C%2B%2B-334155?style=flat-square&logo=cplusplus&logoColor=60A5FA" alt="C++" /> <img src="https://img.shields.io/badge/STM32_HAL-334155?style=flat-square&logo=stmicroelectronics&logoColor=38BDF8" alt="STM32" /> <img src="https://img.shields.io/badge/FreeRTOS-334155?style=flat-square&logo=arm&logoColor=3FB950" alt="FreeRTOS" /> <img src="https://img.shields.io/badge/ESP32--S3-334155?style=flat-square&logo=espressif&logoColor=E7352C" alt="ESP32-S3" /> <img src="https://img.shields.io/badge/Arduino-334155?style=flat-square&logo=arduino&logoColor=00979D" alt="Arduino" /><br/>`UART` `I2C` `ADC` `PWM` `RTC` `BLE Mesh` |
+| **Tools & GUI** | <img src="https://img.shields.io/badge/Git-334155?style=flat-square&logo=git&logoColor=F05032" alt="Git" /> <img src="https://img.shields.io/badge/Qt_6_%2F_PySide6-334155?style=flat-square&logo=qt&logoColor=41CD52" alt="Qt 6" /> <img src="https://img.shields.io/badge/MySQL-334155?style=flat-square&logo=mysql&logoColor=7DD3FC" alt="MySQL" /> <img src="https://img.shields.io/badge/SQLite-334155?style=flat-square&logo=sqlite&logoColor=60A5FA" alt="SQLite" /><br/>`gcc` `make` `gdb` |
+| **Edge AI** | <img src="https://img.shields.io/badge/Python-334155?style=flat-square&logo=python&logoColor=FACC15" alt="Python" /> <img src="https://img.shields.io/badge/YOLOv8-334155?style=flat-square&logo=ultralytics&logoColor=58A6FF" alt="YOLOv8" /> <img src="https://img.shields.io/badge/ONNX-334155?style=flat-square&logo=onnx&logoColor=38BDF8" alt="ONNX" /> <img src="https://img.shields.io/badge/TensorRT-334155?style=flat-square&logo=nvidia&logoColor=76B900" alt="TensorRT" /> <img src="https://img.shields.io/badge/OpenCV-334155?style=flat-square&logo=opencv&logoColor=818CF8" alt="OpenCV" /> |
 
 ---
 
@@ -45,13 +45,13 @@
 
 | 프로젝트 | 설명 및 기술 스택 |
 | :--- | :--- |
-| 🤖 [**모비 (Mobi)**](https://github.com/carebot-team/care-robot)<br/><img src="https://img.shields.io/badge/팀장_·_진행중-0E7490?style=flat-square" alt="팀장 · 진행중" /> <img src="https://img.shields.io/badge/4인_팀-1E293B?style=flat-square" alt="4인 팀" /> | 혼자 계신 어르신 곁에서 감정을 표현하고, 이상 징후가 있으면 직접 찾아가 확인하는 돌봄 로봇.<br/>**담당**: 플랫폼 · BSP, ROS 2<br/>`Jetson Orin Nano` `ROS 2 Jazzy` `TurtleBot3` `ESP32-S3` `STM32` |
-| 🐧 [**Practice-RPi-BSP**](https://github.com/rapagoo/Practice-RPi-BSP)<br/><img src="https://img.shields.io/badge/개인-1E293B?style=flat-square" alt="개인" /> | Raspberry Pi 4 BSP 실습. U-Boot · 커널 수정(시스템 콜 추가), LED · Key 디바이스 드라이버 단계별 구현 및 Yocto 레이어 작성.<br/>`C` `U-Boot` `Linux Kernel` `Device Tree` `Yocto` |
+| 🤖 [**모비 (Mobi)**](https://github.com/carebot-team/care-robot)<br/><img src="https://img.shields.io/badge/팀장_·_진행중-0E7490?style=flat-square" alt="팀장 · 진행중" /> <img src="https://img.shields.io/badge/4인_팀-334155?style=flat-square" alt="4인 팀" /> | 혼자 계신 어르신 곁에서 감정을 표현하고, 이상 징후가 있으면 직접 찾아가 확인하는 돌봄 로봇.<br/>**담당**: 플랫폼 · BSP, ROS 2<br/>`Jetson Orin Nano` `ROS 2 Jazzy` `TurtleBot3` `ESP32-S3` `STM32` |
+| 🐧 [**Practice-RPi-BSP**](https://github.com/rapagoo/Practice-RPi-BSP)<br/><img src="https://img.shields.io/badge/개인-334155?style=flat-square" alt="개인" /> | Raspberry Pi 4 BSP 실습. U-Boot · 커널 수정(시스템 콜 추가), LED · Key 디바이스 드라이버 단계별 구현 및 Yocto 레이어 작성.<br/>`C` `U-Boot` `Linux Kernel` `Device Tree` `Yocto` |
 | 🍊 [**Practice-BSP**](https://github.com/rapagoo/Practice-BSP)<br/><img src="https://img.shields.io/badge/개인_·_진행중-0E7490?style=flat-square" alt="개인 · 진행중" /> | Orange Pi Zero 3(H618)로 Bootlin 과정 개인 진행 중. 부트로더부터 드라이버까지 임베디드 리눅스 전 계층 직접 구축.<br/>`C` `TF-A` `U-Boot` `Linux Kernel` `rootfs` `I2C Driver` |
-| 🚲 [**Project-NOSTOS**](https://github.com/rapagoo/Project-NOSTOS)<br/><img src="https://img.shields.io/badge/팀_프로젝트-1E293B?style=flat-square" alt="팀 프로젝트" /> | 그룹 라이딩 중 속도 · 환경 · 안전 신호를 공유하는 3노드 임베디드 시스템.<br/>**담당**: STM32 펌웨어<br/>`C` `STM32F411` `FreeRTOS` `ESP32-S3 BLE Mesh` |
-| 🎎 [**Project-Mugunghwa**](https://github.com/rapagoo/Project-Mugunghwa)<br/><img src="https://img.shields.io/badge/2인_팀-1E293B?style=flat-square" alt="2인 팀" /> <img src="https://img.shields.io/badge/12.76→18.53_FPS-238636?style=flat-square" alt="12.76→18.53 FPS" /> | Jetson · Pi · STM32 · Arduino 4보드로 만든 "무궁화 꽃이 피었습니다" 게임.<br/>**담당**: Pi 경기 제어 · 통신 연동, Jetson 추론 (TensorRT 최적화 **12.76 → 18.53 FPS**)<br/>`C` `Raspberry Pi` `Jetson` `YOLOv8-pose` `TensorRT` |
-| 🏋️ [**Project-WorkoutPoseChecker**](https://github.com/rapagoo/Project-WorkoutPoseChecker)<br/><img src="https://img.shields.io/badge/팀_프로젝트-1E293B?style=flat-square" alt="팀 프로젝트" /> | 웹캠으로 스쿼트 · 팔굽혀펴기 자세와 횟수를 실시간 판정하는 데스크톱 앱.<br/>`Python` `YOLO Pose` `OpenCV` `PySide6` |
-| 🧪 **생성형 AI 프로젝트**<br/><img src="https://img.shields.io/badge/진행중_·_공개예정-334155?style=flat-square" alt="진행중 · 공개예정" /> | 진행 중, 완료 후 레포지토리 공개 예정. |
+| 🚲 [**Project-NOSTOS**](https://github.com/rapagoo/Project-NOSTOS)<br/><img src="https://img.shields.io/badge/팀_프로젝트-334155?style=flat-square" alt="팀 프로젝트" /> | 그룹 라이딩 중 속도 · 환경 · 안전 신호를 공유하는 3노드 임베디드 시스템.<br/>**담당**: STM32 펌웨어<br/>`C` `STM32F411` `FreeRTOS` `ESP32-S3 BLE Mesh` |
+| 🎎 [**Project-Mugunghwa**](https://github.com/rapagoo/Project-Mugunghwa)<br/><img src="https://img.shields.io/badge/2인_팀-334155?style=flat-square" alt="2인 팀" /> <img src="https://img.shields.io/badge/12.76→18.53_FPS-238636?style=flat-square" alt="12.76→18.53 FPS" /> | Jetson · Pi · STM32 · Arduino 4보드로 만든 "무궁화 꽃이 피었습니다" 게임.<br/>**담당**: Pi 경기 제어 · 통신 연동, Jetson 추론 (TensorRT 최적화 **12.76 → 18.53 FPS**)<br/>`C` `Raspberry Pi` `Jetson` `YOLOv8-pose` `TensorRT` |
+| 🏋️ [**Project-WorkoutPoseChecker**](https://github.com/rapagoo/Project-WorkoutPoseChecker)<br/><img src="https://img.shields.io/badge/팀_프로젝트-334155?style=flat-square" alt="팀 프로젝트" /> | 웹캠으로 스쿼트 · 팔굽혀펴기 자세와 횟수를 실시간 판정하는 데스크톱 앱.<br/>`Python` `YOLO Pose` `OpenCV` `PySide6` |
+| 🧪 **생성형 AI 프로젝트**<br/><img src="https://img.shields.io/badge/진행중_·_공개예정-475569?style=flat-square" alt="진행중 · 공개예정" /> | 진행 중, 완료 후 레포지토리 공개 예정. |
 
 ---
 
@@ -96,11 +96,11 @@
 
 <div align="center">
 
-<img height="150" src="https://github-readme-stats.vercel.app/api?username=rapagoo&show_icons=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=0F172A&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" alt="rapagoo GitHub Stats" />
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rapagoo&layout=compact&hide_border=true&bg_color=0F172A&title_color=58A6FF&text_color=C9D1D9" alt="rapagoo Top Languages" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=rapagoo&show_icons=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=1E293B&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" alt="rapagoo GitHub Stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rapagoo&layout=compact&hide_border=true&bg_color=1E293B&title_color=58A6FF&text_color=C9D1D9" alt="rapagoo Top Languages" />
 
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,50:1E293B,100:0F172A&height=95&section=footer" width="100%" alt="Footer Wave" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:334155,100:1E293B&height=95&section=footer" width="100%" alt="Footer Wave" />
 </div>
