@@ -1,12 +1,19 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0E7490&height=195&section=header&text=Sungrok%20Hong&fontSize=44&fontColor=E6EDF3&fontAlignY=38&desc=Embedded%20Linux%20BSP%20%C2%B7%20MCU%20Firmware&descAlignY=63&descSize=16&animation=fadeIn" width="100%" alt="Sungrok Hong Header Banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:112240,100:0E7490&height=195&section=header&text=Sungrok%20Hong&fontSize=44&fontColor=E6EDF3&fontAlignY=35&desc=Embedded%20Linux%20BSP%20%C2%B7%20MCU%20Firmware&descAlignY=56&descSize=16&animation=fadeIn" width="100%" alt="Sungrok Hong Header Banner" />
 
 <!-- Terminal Typing Slogan -->
 <a href="https://github.com/rapagoo">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=58A6FF&center=true&vCenter=true&width=720&height=42&lines=%24+cat+%2Fproc%2Fdev%2Frapagoo+%7C+Embedded+Linux+BSP+%C2%B7+Firmware;TF-A+%C2%B7+U-Boot+%C2%B7+Linux+Kernel+%C2%B7+Device+Driver+%C2%B7+Yocto;Building+code+that+runs+directly+on+hardware." alt="Typing SVG" />
 </a>
+
+<!-- Contact -->
+<p>
+  <a href="mailto:sungrocknroll@gmail.com">
+    <img src="https://img.shields.io/badge/sungrocknroll%40gmail.com-161B22?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+</p>
 
 </div>
 
@@ -89,12 +96,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=rapagoo&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" alt="rapagoo GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rapagoo&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="rapagoo Top Languages" />
-
-<br/>
-
-<img src="https://streak-stats.demolab.com/?user=rapagoo&hide_border=true&background=0D1117&ring=58A6FF&fire=3FB950&currStreakLabel=58A6FF&sideLabels=C9D1D9&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=8B949E&stroke=1F2937" alt="rapagoo GitHub Streak" />
+<img height="150" src="https://github-readme-stats.vercel.app/api?username=rapagoo&show_icons=true&hide_rank=true&hide=stars,issues&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=3FB950&text_color=C9D1D9" alt="rapagoo GitHub Stats" />
+<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rapagoo&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="rapagoo Top Languages" />
 
 </div>
 
